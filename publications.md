@@ -30,25 +30,28 @@ For a complete and up-to-date list see the [Google Scholar](https://scholar.goog
 
 ## Mathematical Properties of Green's Functions and Numerical Algorithms
 
-1. [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://doi.org/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
-2. [Feynman diagrammatics based on discrete pole representations](https://doi.org/10.1103/PhysRevB.110.075158) — *Phys. Rev. B* 110, 075158 (2024)
-3. [Denoising of imaginary time response functions with Hankel projections](https://doi.org/10.1103/PhysRevResearch.6.L032042) — *Phys. Rev. Research* 6, L032042 (2024)
-4. [Minimal pole representation and controlled analytic continuation of Matsubara response functions](https://doi.org/10.1103/PhysRevB.110.035154) — *Phys. Rev. B* 110, 035154 (2024)
-5. [Robust analytic continuation of Green's functions via projection, pole estimation, and semidefinite relaxation](https://doi.org/10.1103/PhysRevB.107.075151) — *Phys. Rev. B* 107, 075151 (2023)
+1. [Global approximations to correlation functions of strongly interacting quantum field theories](https://doi.org/10.1103/jyjg-rzdk) — *Phys. Rev. B* 114, 175134 (2026)
+2. [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://doi.org/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
+3. [Feynman diagrammatics based on discrete pole representations](https://doi.org/10.1103/PhysRevB.110.075158) — *Phys. Rev. B* 110, 075158 (2024)
+4. [Denoising of imaginary time response functions with Hankel projections](https://doi.org/10.1103/PhysRevResearch.6.L032042) — *Phys. Rev. Research* 6, L032042 (2024)
+5. [Minimal pole representation and controlled analytic continuation of Matsubara response functions](https://doi.org/10.1103/PhysRevB.110.035154) — *Phys. Rev. B* 110, 035154 (2024)
+6. [Robust analytic continuation of Green's functions via projection, pole estimation, and semidefinite relaxation](https://doi.org/10.1103/PhysRevB.107.075151) — *Phys. Rev. B* 107, 075151 (2023)
 
 ---
 
 ## Application Projects
 
-1. [Large exciton binding energy in a bulk van der Waals magnet from quasi-1D electronic localization](https://doi.org/10.1038/s41467-025-56457-x) — *Nature Commun.* (2025)
-2. [Chirped amplitude mode in photo-excited superconductors](https://doi.org/10.1103/PhysRevB.111.094502) — *Phys. Rev. B* 111, 094502 (2025)
-3. [Unambiguous fluctuation decomposition of the self-energy: pseudogap physics beyond spin fluctuations](https://doi.org/10.1103/PhysRevLett.132.216501) — *Phys. Rev. Lett.* 132, 216501 (2024)
-4. [Stark–many-body localization in interacting infinite-dimensional systems](https://doi.org/10.1103/PhysRevLett.132.166301) — *Phys. Rev. Lett.* 132, 166301 (2024)
-5. [Ab initio self-energy embedding for the photoemission spectra of NiO and MnO](https://doi.org/10.1103/PhysRevB.102.085105) — *Phys. Rev. B* 102, 085105 (2020)
+1. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* (2026)
+2. [Large exciton binding energy in a bulk van der Waals magnet from quasi-1D electronic localization](https://doi.org/10.1038/s41467-025-56457-x) — *Nature Commun.* (2025)
+3. [Chirped amplitude mode in photo-excited superconductors](https://doi.org/10.1103/PhysRevB.111.094502) — *Phys. Rev. B* 111, 094502 (2025)
+4. [Unambiguous fluctuation decomposition of the self-energy: pseudogap physics beyond spin fluctuations](https://doi.org/10.1103/PhysRevLett.132.216501) — *Phys. Rev. Lett.* 132, 216501 (2024)
+5. [Stark–many-body localization in interacting infinite-dimensional systems](https://doi.org/10.1103/PhysRevLett.132.166301) — *Phys. Rev. Lett.* 132, 166301 (2024)
+6. [Ab initio self-energy embedding for the photoemission spectra of NiO and MnO](https://doi.org/10.1103/PhysRevB.102.085105) — *Phys. Rev. B* 102, 085105 (2020)
 
 ---
 
 ## Open Source Software
 
-1. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* (2026)
-2. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* (2024)
+1. [The ALPS project release 3.0: open source software for strongly correlated systems](https://arxiv.org/abs/2610.03884) — arXiv:2610.03884 (2026)
+2. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
+3. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* (2024)

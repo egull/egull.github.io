@@ -24,7 +24,7 @@ Green is a C++ framework for self-consistent finite-temperature many-body pertur
 
 H-NESSi (Hierarchical Non-Equilibrium Systems Simulation) is an open-source C++ package for simulating strongly correlated quantum systems far from equilibrium. It solves the Kadanoff-Baym equations using hierarchical low-rank compression of the two-time Green's function, combined with the discrete Lehmann representation and high-order time-stepping schemes. MPI and OpenMP parallelization enable large-scale simulations of driven superconductors, multiorbital systems, and the nonequilibrium Hubbard model that are otherwise computationally prohibitive.
 
-- Paper: [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* (2026)
+- Paper: [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
 - Repository: [github.com/KBE-hodlr/H-NESSi](https://github.com/KBE-hodlr/H-NESSi)
 
 ---
@@ -45,6 +45,7 @@ MiniPole is a Python package implementing the matrix-valued Minimal Pole Method 
 ALPS (Algorithms and Libraries for Physics Simulations) is a broad open-source software project providing standardized, well-tested implementations of numerical algorithms for strongly correlated quantum lattice models. It includes quantum Monte Carlo, exact diagonalization, DMRG, and DMFT solvers for spin, bosonic, and fermionic systems.
 
 - Website: [alps.comp-phys.org](https://alps.comp-phys.org/)
+- Paper: [The ALPS project release 3.0: open source software for strongly correlated systems](https://arxiv.org/abs/2610.03884) — arXiv:2610.03884 (2026)
 - Repository: [github.com/ALPSim/ALPS](https://github.com/ALPSim/ALPS)
 
 ALPS development is organized via [Gull Consulting L.L.C](/llc/).
