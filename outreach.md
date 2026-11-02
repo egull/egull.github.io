@@ -8,7 +8,7 @@ permalink: /outreach/
 
 Emanuel Gull has been elected a Fellow of the American Physical Society, on the nomination of the APS Division of Computational Physics. The fellowship recognizes his development of numerical methods for the study of strongly correlated electron systems, including quantum impurity solvers, and their application to correlated materials. As announced by the Faculty of Physics of the University of Warsaw, Dominika Zgid was elected a Fellow in the same year, for fundamental contributions to accurate ab initio computational methods for many-body systems in molecules and solids. Both hold ERC Advanced Grants at the University of Warsaw.
 
-[Read the announcement (in Polish)](https://m.fuw.edu.pl/aktualnosci-all/news10440.html)
+[University of Michigan announcement](https://news.umich.edu/five-u-m-researchers-named-american-physical-society-fellows/) · [University of Warsaw announcement (in Polish)](https://m.fuw.edu.pl/aktualnosci-all/news10440.html) · [Faculty of Physics, University of Warsaw on Facebook (in Polish)](https://www.facebook.com/fizykaUW/posts/-prof-dominika-zgid-i-prof-emanuel-gull-z-wydzia%C5%82u-fizyki-uniwersytetu-warszawsk/1878619500374648/)
 
 ---
 

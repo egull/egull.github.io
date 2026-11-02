@@ -32,15 +32,18 @@ Lists 5 recent publications and 4–5 recent preprints. Update whenever a new pa
 
 ### 2. Current group members (`people.md`) — update when people join or leave
 
-Current members (as of April 2026):
+Current members (as of October 2026):
 
 | Name | Role | Scholar |
 |---|---|---|
 | Rayan Farid | Postdoc (Warsaw) | https://scholar.google.com/citations?user=lpb--t0AAAAJ |
-| Lei Zhang | PhD (Michigan) | https://scholar.google.com/citations?user=znwC5ycAAAAJ |
-| Yang Yu | PhD (Michigan) | https://scholar.google.com/citations?user=fjJ3INIAAAAJ |
+| Aiman Al-Eryani | Postdoc (Warsaw) | https://scholar.google.com/citations?user=0l5nZlkAAAAJ |
+| Chenan Wei | Postdoc (Warsaw) | https://scholar.google.com/citations?user=0GjBB_AAAAAJ |
 | Agnieszka Jażdżewska | PhD (Warsaw) | — |
+| Jakub Grabarczyk | PhD (Warsaw) | — |
 | Gaurav Harsha | Staff Scientist (Michigan, Zgid group) | https://scholar.google.com/citations?user=4zxluS4AAAAJ |
+| Tianran Chen | Long-term Visitor (West Chester University) | https://scholar.google.com/citations?user=H4R0UTsAAAAJ |
+| Shuta Matsuura | Long-term Visitor (University of Tokyo) | https://scholar.google.com/citations?user=qbKdMYEAAAAJ |
 
 When someone leaves, move them to the alumni table (sorted alphabetically by last name). Add Scholar link and thesis link (for PhD alumni) if available.
 
