@@ -21,7 +21,7 @@ For a complete and up-to-date list see the [Google Scholar](https://scholar.goog
 ## Realistic Electronic Structure Methods
 
 1. [Real-Frequency Diagrammatics with Pole Representations](https://arxiv.org/abs/2609.26703) — arXiv:2609.26703 (2026)
-2. [Symmetry adaptation for self-consistent many-body calculations](https://doi.org/10.1016/j.cpc.2024.109401) — *Comput. Phys. Commun.* (2024)
+2. [Symmetry adaptation for self-consistent many-body calculations](https://doi.org/10.1016/j.cpc.2024.109401) — *Comput. Phys. Commun.* 307, 109401 (2025)
 3. [Equivariant neural network for Green's functions of molecules and materials](https://doi.org/10.1103/PhysRevB.109.075112) — *Phys. Rev. B* 109, 075112 (2024)
 4. [Fully self-consistent finite-temperature GW in Gaussian Bloch orbitals for solids](https://doi.org/10.1103/PhysRevB.106.235104) — *Phys. Rev. B* 106, 235104 (2022)
 5. [Relativistic self-consistent GW: Exact two-component formalism with one-electron approximation for solids](https://doi.org/10.1103/PhysRevB.106.085121) — *Phys. Rev. B* 106, 085121 (2022)
@@ -41,8 +41,8 @@ For a complete and up-to-date list see the [Google Scholar](https://scholar.goog
 
 ## Application Projects
 
-1. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* (2026)
-2. [Large exciton binding energy in a bulk van der Waals magnet from quasi-1D electronic localization](https://doi.org/10.1038/s41467-025-56457-x) — *Nature Commun.* (2025)
+1. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* 10, 114003 (2026)
+2. [Large exciton binding energy in a bulk van der Waals magnet from quasi-1D electronic localization](https://doi.org/10.1038/s41467-025-56457-x) — *Nature Commun.* 16, 1134 (2025)
 3. [Chirped amplitude mode in photo-excited superconductors](https://doi.org/10.1103/PhysRevB.111.094502) — *Phys. Rev. B* 111, 094502 (2025)
 4. [Unambiguous fluctuation decomposition of the self-energy: pseudogap physics beyond spin fluctuations](https://doi.org/10.1103/PhysRevLett.132.216501) — *Phys. Rev. Lett.* 132, 216501 (2024)
 5. [Stark–many-body localization in interacting infinite-dimensional systems](https://doi.org/10.1103/PhysRevLett.132.166301) — *Phys. Rev. Lett.* 132, 166301 (2024)
@@ -54,4 +54,4 @@ For a complete and up-to-date list see the [Google Scholar](https://scholar.goog
 
 1. [The ALPS project release 3.0: open source software for strongly correlated systems](https://arxiv.org/abs/2610.03884) — arXiv:2610.03884 (2026)
 2. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
-3. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* (2024)
+3. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)

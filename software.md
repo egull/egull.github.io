@@ -15,7 +15,7 @@ We develop open source software for quantum many-body calculations. All codes ar
 Green is a C++ framework for self-consistent finite-temperature many-body perturbation theory for molecules and periodic solids. It implements the GW and GF2 approximations using Gaussian basis sets and supports coupling to extended dynamical mean-field theory (EDMFT). The code is designed for high-performance computing environments and targets ab initio electronic structure of real materials.
 
 - Website: [green-phys.org](https://green-phys.org)
-- Paper: [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory for molecules and solids](https://www.sciencedirect.com/science/article/pii/S0010465524003035), *Comput. Phys. Commun.* (2024)
+- Paper: [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory for molecules and solids](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)
 - Repository: [github.com/Green-Phys/green-mbpt](https://github.com/Green-Phys/green-mbpt)
 
 ---
@@ -33,7 +33,7 @@ H-NESSi (Hierarchical Non-Equilibrium Systems Simulation) is an open-source C++ 
 
 MiniPole is a Python package implementing the matrix-valued Minimal Pole Method (MPM) for analytic continuation of Green's functions and self-energies. Given noisy Matsubara or real-frequency data, it recovers spectral functions via compact pole representations, with variants supporting discrete Lehmann representation coefficients and real-frequency fitting. It is available on PyPI and is part of the Green software ecosystem.
 
-- Papers: [Minimal pole representation and controlled analytic continuation of Matsubara response functions](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.110.035154) — *Phys. Rev. B* 110, 035154 (2024); [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
+- Papers: [Minimal pole representation and controlled analytic continuation of Matsubara response functions](https://doi.org/10.1103/PhysRevB.110.035154) — *Phys. Rev. B* 110, 035154 (2024); [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://doi.org/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
 - Repository: [github.com/Green-Phys/MiniPole](https://github.com/Green-Phys/MiniPole)
 
 ---

@@ -30,20 +30,16 @@ We have open positions for postdocs and PhD students. See the [Positions](/posit
 
 ### Recent Publications
 
-1. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* (2026)
-2. [Global approximations to correlation functions of strongly interacting quantum field theories](https://doi.org/10.1103/jyjg-rzdk) — *Phys. Rev. B* 114, 175134 (2026)
-3. [Compact representation and long-time extrapolation of real-time data for quantum systems using the ESPRIT algorithm](https://doi.org/10.1103/8vzv-y74m) — *Phys. Rev. B* 113, 115129 (2026)
-4. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
-5. [Multi-orbital dynamical mean-field theory with a complex-time solver](https://doi.org/10.1103/yqv4-4vjx) — *Phys. Rev. Research* 8, 023142 (2026)
-6. [Inchworm tensor train hybridization expansion quantum impurity solver](https://doi.org/10.1103/yt8p-vr1v) — *Phys. Rev. B* 112, 085120 (2025)
-7. [Minimal pole representation for spectral functions](https://doi.org/10.1063/5.0273763) — *J. Chem. Phys.* 162, 214111 (2025)
-8. [Pairing boost from enhanced spin-fermion coupling in the pseudogap regime](https://doi.org/10.1103/jbz7-wjtd) — *Phys. Rev. B* 112, L041105 (2025)
+1. [Compact and stable representation of real-frequency spectral functions for machine learning](https://doi.org/10.1103/t4wp-kpxs) — *Phys. Rev. Research* (2026)
+2. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* 10, 114003 (2026)
+3. [Global approximations to correlation functions of strongly interacting quantum field theories](https://doi.org/10.1103/jyjg-rzdk) — *Phys. Rev. B* 114, 175134 (2026)
+4. [Compact representation and long-time extrapolation of real-time data for quantum systems using the ESPRIT algorithm](https://doi.org/10.1103/8vzv-y74m) — *Phys. Rev. B* 113, 115129 (2026)
+5. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
 
 ### Recent Preprints
 
 1. [The ALPS project release 3.0: open source software for strongly correlated systems](https://arxiv.org/abs/2610.03884) (October 2, 2026)
 2. [Real-Frequency Diagrammatics with Pole Representations](https://arxiv.org/abs/2609.26703) (September 22, 2026)
-3. [Compact and Stable Representation of Real-Frequency Spectral Functions for Machine Learning](https://arxiv.org/abs/2607.11190) (July 13, 2026)
-4. [Hybrid Hamiltonian-diagrammatic quantum impurity solver](https://arxiv.org/abs/2606.11095) (June 9, 2026)
-5. [Validity and Limits of Low Order Hybridization Expansion Approaches for Multi-Orbital Systems](https://arxiv.org/abs/2605.02228) (May 4, 2026)
-6. [Symmetry-resolved topology from interacting Green's functions](https://arxiv.org/abs/2511.22740) (November 27, 2025)
+3. [Hybrid Hamiltonian-diagrammatic quantum impurity solver](https://arxiv.org/abs/2606.11095) (June 9, 2026)
+4. [Validity and Limits of Low Order Hybridization Expansion Approaches for Multi-Orbital Systems](https://arxiv.org/abs/2605.02228) (May 4, 2026)
+5. [Symmetry-resolved topology from interacting Green's functions](https://arxiv.org/abs/2511.22740) (November 27, 2025)

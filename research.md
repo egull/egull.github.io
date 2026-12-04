@@ -30,7 +30,7 @@ Green's functions and self-energies in quantum many-body theory are smooth funct
 2. [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://doi.org/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
 3. [Nevanlinna Analytical Continuation](https://doi.org/10.1103/PhysRevLett.126.056402) — *Phys. Rev. Lett.* 126, 056402 (2021)
 4. [Chebyshev polynomial representation of imaginary time response functions](https://doi.org/10.1103/PhysRevB.98.075127) — *Phys. Rev. B* 98, 075127 (2018)
-5. [Compact and Stable Representation of Real-Frequency Spectral Functions for Machine Learning](https://arxiv.org/abs/2607.11190) — arXiv:2607.11190 (2026)
+5. [Compact and stable representation of real-frequency spectral functions for machine learning](https://doi.org/10.1103/t4wp-kpxs) — *Phys. Rev. Research* (2026)
 
 ---
 
@@ -48,7 +48,7 @@ Green's functions encode the full many-body physics of a quantum system and sati
 
 Whether quantum computers will outperform classical methods for quantum many-body simulation remains an open question. We develop algorithms at the interface of classical and quantum computing, including methods that use quantum hardware to solve impurity problems and approaches that combine quantum circuit ansätze with classical diagrammatic techniques. A central focus is on rigorously understanding when and whether quantum algorithms offer a genuine advantage over state-of-the-art classical methods.
 
-1. [Quantum-centric Supercomputing for Materials Science: A Perspective on Challenges and Future Directions](https://doi.org/10.1016/j.future.2024.04.060) — *Future Generation Computer Systems* 160 (2024)
+1. [Quantum-centric Supercomputing for Materials Science: A Perspective on Challenges and Future Directions](https://doi.org/10.1016/j.future.2024.04.060) — *Future Generation Computer Systems* 160, 666 (2024)
 2. [Denoising and Extension of Response Functions in the Time Domain](https://doi.org/10.1103/PhysRevLett.132.160403) — *Phys. Rev. Lett.* 132, 160403 (2024)
 
 ---
@@ -58,7 +58,7 @@ Whether quantum computers will outperform classical methods for quantum many-bod
 Ab initio simulations of real materials require treating both weak and strong electronic correlations on equal footing. In collaboration with the Zgid group, we develop self-consistent many-body perturbation theory methods for solids, as well as embedding approaches such as self-energy embedding theory (SEET) that treat a correlated subspace exactly while describing the rest at a perturbative level. These methods are implemented in the Green software framework.
 
 1. [Finite Temperature Quantum Embedding Theories for Correlated Systems](https://doi.org/10.1088/1367-2630/aa5d34) — *New J. Phys.* 19, 023047 (2017)
-2. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* (2024)
+2. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)
 3. [Real-Frequency Diagrammatics with Pole Representations](https://arxiv.org/abs/2609.26703) — arXiv:2609.26703 (2026)
 
 ---

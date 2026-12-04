@@ -61,7 +61,7 @@ permalink: /people/
 | [Alexander Gaenko](https://scholar.google.com/citations?user=8zKjqHIAAAAJ) | Staff Scientist (Michigan) | Software Engineer |
 | [Qiang Han](https://scholar.google.com/citations?user=OMoxVzsAAAAJ) | Undergraduate (Columbia) | |
 | [Masaru Hitomi](https://scholar.google.com/citations?user=wOO2ew0AAAAJ) | Sabbatical Visitor (Warsaw) | [Tohoku University](https://researchmap.jp/MasaruHitomi?lang=en) |
-| [Sergei Iskakov](https://scholar.google.com/citations?user=NZ93EwYAAAAJ) | Staff Scientist (Michigan) | |
+| [Sergei Iskakov](https://scholar.google.com/citations?user=GHL-dHgAAAAJ) | Staff Scientist (Michigan) | |
 | [Joe (Joseph) Kleinhenz](https://scholar.google.com/citations?user=dhbTENMAAAAJ) | PhD (Michigan) | Prescient Design, Genentech — [Nonequilibrium Dynamics of Strongly Correlated Systems](https://deepblue.lib.umich.edu/handle/2027.42/169814) |
 | [Igor Krivenko](https://scholar.google.com/citations?user=nZuRQs4AAAAJ) | Postdoc (Michigan) | [Universität Hamburg](https://www.physik.uni-hamburg.de/en/th1/personen/lichtenstein-alexander/krivenko-igor.html) |
 | [James P.F. LeBlanc](https://scholar.google.com/citations?user=rIvvsYsAAAAJ) | Postdoc (Michigan, 2014–2016) | [Associate Professor, Memorial University of Newfoundland](https://www.mun.ca/physics/our-people/faculty/dr-james-leblanc/) |
