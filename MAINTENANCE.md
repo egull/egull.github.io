@@ -61,6 +61,8 @@ People get promoted or change institutions. Search name + institution to find up
 
 Positions are funded by the ERC Advanced grant *Quantum Algorithms*. Update if the grant ends or positions are no longer available.
 
+**ALPS software engineer (Virginia Tech)** — partner posting, not a group position. Remove it once it is no longer listed at https://alps.comp-phys.org/opportunities/.
+
 **PhD timeline** — the numbered timeline is specific to the 2026–2027 cycle and must be updated each year. Check https://szkolydoktorskie.uw.edu.pl/en/ for the new cycle's dates (typically published in early spring) and update both the dates and the recruitment page link.
 
 ---

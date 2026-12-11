@@ -36,3 +36,15 @@ Tentative application timeline for 2027–2028 (estimated from the prior cycle; 
 ## Master and Bachelor Students
 
 Thesis topics are available at the University of Warsaw. All candidates are welcome. Possibilities for international candidates exist via Erasmus and other exchange programs. Contact [emanuel.gull@gmail.com](mailto:emanuel.gull@gmail.com) for information.
+
+---
+
+## Partner Opening: ALPS Software Engineer (Virginia Tech)
+
+The [ALPS](https://alps.comp-phys.org) collaboration, of which the Gull group is a partner, is looking for a software engineer to help modernize its open-source software for simulating correlated quantum systems. The work includes designing an API for contributed physics codes, onboarding new application packages, simplifying installation and packaging, and maintaining continuous integration, testing, and documentation.
+
+- **Employer and location:** Virginia Tech, Blacksburg, VA, USA (full-time, onsite). Part-time remote roles are also available for candidates based in the United States.
+- **Start and duration:** January 2027, for one year, with possible extension pending funding.
+- **Background:** a degree in physics or a closely related field, C/C++ and Python for scientific software, and experience with HPC, CI/CD, and software packaging.
+
+See the [full announcement](https://alps.comp-phys.org/opportunities/) for details and application materials. Applications go to Vito Scarola at [scarola@vt.edu](mailto:scarola@vt.edu), not to the Gull group.
