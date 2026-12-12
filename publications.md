@@ -31,11 +31,12 @@ For a complete and up-to-date list see the [Google Scholar](https://scholar.goog
 ## Mathematical Properties of Green's Functions and Numerical Algorithms
 
 1. [Global approximations to correlation functions of strongly interacting quantum field theories](https://doi.org/10.1103/jyjg-rzdk) — *Phys. Rev. B* 114, 175134 (2026)
-2. [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://doi.org/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
-3. [Feynman diagrammatics based on discrete pole representations](https://doi.org/10.1103/PhysRevB.110.075158) — *Phys. Rev. B* 110, 075158 (2024)
-4. [Denoising of imaginary time response functions with Hankel projections](https://doi.org/10.1103/PhysRevResearch.6.L032042) — *Phys. Rev. Research* 6, L032042 (2024)
-5. [Minimal pole representation and controlled analytic continuation of Matsubara response functions](https://doi.org/10.1103/PhysRevB.110.035154) — *Phys. Rev. B* 110, 035154 (2024)
-6. [Robust analytic continuation of Green's functions via projection, pole estimation, and semidefinite relaxation](https://doi.org/10.1103/PhysRevB.107.075151) — *Phys. Rev. B* 107, 075151 (2023)
+2. [Compact representation and long-time extrapolation of real-time data for quantum systems using the ESPRIT algorithm](https://doi.org/10.1103/8vzv-y74m) — *Phys. Rev. B* 113, 115129 (2026)
+3. [Minimal pole representation and analytic continuation of matrix-valued correlation functions](https://doi.org/10.1103/PhysRevB.110.235131) — *Phys. Rev. B* 110, 235131 (2024)
+4. [Feynman diagrammatics based on discrete pole representations](https://doi.org/10.1103/PhysRevB.110.075158) — *Phys. Rev. B* 110, 075158 (2024)
+5. [Denoising of imaginary time response functions with Hankel projections](https://doi.org/10.1103/PhysRevResearch.6.L032042) — *Phys. Rev. Research* 6, L032042 (2024)
+6. [Minimal pole representation and controlled analytic continuation of Matsubara response functions](https://doi.org/10.1103/PhysRevB.110.035154) — *Phys. Rev. B* 110, 035154 (2024)
+7. [Robust analytic continuation of Green's functions via projection, pole estimation, and semidefinite relaxation](https://doi.org/10.1103/PhysRevB.107.075151) — *Phys. Rev. B* 107, 075151 (2023)
 
 ---
 
@@ -52,6 +53,7 @@ For a complete and up-to-date list see the [Google Scholar](https://scholar.goog
 
 ## Open Source Software
 
-1. [The ALPS project release 3.0: open source software for strongly correlated systems](https://arxiv.org/abs/2610.03884) — arXiv:2610.03884 (2026)
-2. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
-3. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)
+1. [Green/WeakCoupling 1.0.0: Symmetry-adapted self-consistent many-body perturbation theory for molecules and solids](https://doi.org/10.1016/j.cpc.2026.110486) — *Comput. Phys. Commun.* 331, 110486 (2027)
+2. [The ALPS project release 3.0: open source software for strongly correlated systems](https://arxiv.org/abs/2610.03884) — arXiv:2610.03884 (2026)
+3. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
+4. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)

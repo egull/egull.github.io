@@ -15,6 +15,7 @@ We develop open source software for quantum many-body calculations. All codes ar
 Green is a C++ framework for self-consistent finite-temperature many-body perturbation theory for molecules and periodic solids. It implements the GW and GF2 approximations using Gaussian basis sets and supports coupling to extended dynamical mean-field theory (EDMFT). The code is designed for high-performance computing environments and targets ab initio electronic structure of real materials.
 
 - Website: [green-phys.org](https://green-phys.org)
+- Paper (version 1.0.0): [Green/WeakCoupling 1.0.0: Symmetry-adapted self-consistent many-body perturbation theory for molecules and solids](https://doi.org/10.1016/j.cpc.2026.110486) — *Comput. Phys. Commun.* 331, 110486 (2027)
 - Paper: [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory for molecules and solids](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)
 - Repository: [github.com/Green-Phys/green-mbpt](https://github.com/Green-Phys/green-mbpt)
 

@@ -30,10 +30,10 @@ We have open positions for postdocs and PhD students. See the [Positions](/posit
 
 ### Recent Publications
 
-1. [Compact and stable representation of real-frequency spectral functions for machine learning](https://doi.org/10.1103/t4wp-kpxs) — *Phys. Rev. Research* (2026)
-2. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* 10, 114003 (2026)
-3. [Global approximations to correlation functions of strongly interacting quantum field theories](https://doi.org/10.1103/jyjg-rzdk) — *Phys. Rev. B* 114, 175134 (2026)
-4. [Compact representation and long-time extrapolation of real-time data for quantum systems using the ESPRIT algorithm](https://doi.org/10.1103/8vzv-y74m) — *Phys. Rev. B* 113, 115129 (2026)
+1. [Green/WeakCoupling 1.0.0: Symmetry-adapted self-consistent many-body perturbation theory for molecules and solids](https://doi.org/10.1016/j.cpc.2026.110486) — *Comput. Phys. Commun.* 331, 110486 (2027)
+2. [Compact and stable representation of real-frequency spectral functions for machine learning](https://doi.org/10.1103/t4wp-kpxs) — *Phys. Rev. Research* (2026)
+3. [Evolution of the saddle point in antimony telluride homologous superlattices](https://doi.org/10.1103/j8kg-kqzh) — *Phys. Rev. Materials* 10, 114003 (2026)
+4. [Global approximations to correlation functions of strongly interacting quantum field theories](https://doi.org/10.1103/jyjg-rzdk) — *Phys. Rev. B* 114, 175134 (2026)
 5. [H-NESSi: The Hierarchical Non-Equilibrium Systems Simulation package](https://doi.org/10.1016/j.cpc.2026.110256) — *Comput. Phys. Commun.* 327, 110256 (2026)
 
 ### Recent Preprints

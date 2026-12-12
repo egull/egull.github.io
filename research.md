@@ -60,6 +60,7 @@ Ab initio simulations of real materials require treating both weak and strong el
 1. [Finite Temperature Quantum Embedding Theories for Correlated Systems](https://doi.org/10.1088/1367-2630/aa5d34) — *New J. Phys.* 19, 023047 (2017)
 2. [Green/WeakCoupling: Implementation of fully self-consistent finite-temperature many-body perturbation theory](https://doi.org/10.1016/j.cpc.2024.109380) — *Comput. Phys. Commun.* 306, 109380 (2025)
 3. [Real-Frequency Diagrammatics with Pole Representations](https://arxiv.org/abs/2609.26703) — arXiv:2609.26703 (2026)
+4. [Green/WeakCoupling 1.0.0: Symmetry-adapted self-consistent many-body perturbation theory for molecules and solids](https://doi.org/10.1016/j.cpc.2026.110486) — *Comput. Phys. Commun.* 331, 110486 (2027)
 
 ---
 
